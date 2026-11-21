@@ -1,0 +1,18 @@
+{
+  "name": "qasimha-node-demo-merchant-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo merchant backend for the Qasimha web demo stores, built on @qasimha/sdk: holds the secret key, creates sessions, confirms orders, verifies webhooks. Includes a mock Qasimha for offline demos.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "prestart": "npm --prefix ../.. run build --silent && npm --prefix ../../../../widget run build --silent",
+    "start": "node server.mjs",
+    "mock": "node mock-qasimha.mjs"
+  },
+  "dependencies": {
+    "@qasimha/sdk": "file:../.."
+  }
+}
